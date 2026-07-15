@@ -1,0 +1,7 @@
+Column,Type,Description
+Age,Integer,Age of the employee in years
+Experience_Years,Float,Total years of professional work experience (0-25)
+Education_Level,Categorical,"Highest qualification: High School, Bachelors, Masters, PhD"
+Job_Role,Categorical,"Job title: Analyst, Developer, Manager, Designer, Consultant"
+Certifications,Integer,Number of professional certifications held (0-5)
+Salary,Float,TARGET VARIABLE - annual/monthly salary (currency units)
